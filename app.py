@@ -60,7 +60,7 @@ def predict():
             - V26
             - V27
             - V28
-            - V29
+            - Amount
           properties:
             V1:
               type: number
@@ -146,7 +146,7 @@ def predict():
             V28:
                 type: number
                 example: 0.0627231690016476
-            V29:
+            Amount:
                 type: number
                 example: 0.219599501987797
     responses:
@@ -167,7 +167,7 @@ def predict():
         'V1', 'V2', 'V3', 'V4', 'V5', 'V6', 'V7', 'V8', 'V9', 'V10',
         'V11', 'V12', 'V13', 'V14', 'V15', 'V16', 'V17', 'V18', 'V19',
         'V20', 'V21', 'V22', 'V23', 'V24', 'V25', 'V26', 'V27', 'V28',
-        'V29'
+        'Amount'
     ]
 
     # Check for missing fields
@@ -184,7 +184,7 @@ def predict():
         'V1', 'V2', 'V3', 'V4', 'V5', 'V6', 'V7', 'V8', 'V9', 'V10',
         'V11', 'V12', 'V13', 'V14', 'V15', 'V16', 'V17', 'V18', 'V19',
         'V20', 'V21', 'V22', 'V23', 'V24', 'V25', 'V26', 'V27', 'V28',
-        'V29'
+        'Amount'
     ]
 
     for field in numeric_fields:
@@ -201,7 +201,7 @@ def predict():
         data['V11'], data['V12'], data['V13'], data['V14'], data['V15'],
         data['V16'], data['V17'], data['V18'], data['V19'], data['V20'],
         data['V21'], data['V22'], data['V23'], data['V24'], data['V25'],
-        data['V26'], data['V27'], data['V28'], data['V29']
+        data['V26'], data['V27'], data['V28'], data['Amount']
     ]])
 
     # Make prediction safely
@@ -227,3 +227,4 @@ def predict():
 
 if __name__ == "__main__":
     app.run(port=5000, debug=True)
+
